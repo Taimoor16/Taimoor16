@@ -1,6 +1,6 @@
 Hy My Name is Taimoor.
 <br>
-This is my first github repository.
+This is my first github repository in github.
 <br>
 And I am study with apna-collage youtube channel.
 
